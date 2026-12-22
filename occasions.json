@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-28",
+  "updatedAt": "2026-12-22",
   "fixedOccasions": [
     {
       "id": "nowruz-1",
@@ -2621,7 +2621,7 @@
       "hijriMonth": 11,
       "hijriDay": 11,
       "category": "religiousShia",
-      "isDayOff": true
+      "isDayOff": false
     },
     {
       "id": "ali-fatima-marriage",
@@ -2630,7 +2630,7 @@
       "hijriMonth": 12,
       "hijriDay": 1,
       "category": "religiousShia",
-      "isDayOff": true
+      "isDayOff": false
     },
     {
       "id": "imam-baqir-martyrdom",
@@ -2684,7 +2684,7 @@
       "hijriMonth": 3,
       "hijriDay": 8,
       "category": "religiousShia",
-      "isDayOff": true
+      "isDayOff": false
     },
     {
       "id": "imam-sajjad-martyrdom",
@@ -3212,6 +3212,24 @@
       "year": 1405,
       "month": 8,
       "day": 22
+    },
+    {
+      "id": "imam-hasan-askari-martyrdom-h1448",
+      "year": 1405,
+      "month": 5,
+      "day": 30
+    },
+    {
+      "id": "imam-mahdi-imamate-start-h1448",
+      "year": 1405,
+      "month": 5,
+      "day": 30
+    },
+    {
+      "id": "fatima-zahra-martyrdom-h1449",
+      "year": 1406,
+      "month": 8,
+      "day": 11
     }
   ],
   "gregorianOccasions": [
